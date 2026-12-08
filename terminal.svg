@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="André Luiz, Analista de Operações na Cogna. Interesses: Python, PLN e inovação.">
+<style>text{font-family:Consolas,Menlo,monospace;font-size:19px}.c{fill:#7ee787}.t{fill:#e6edf3}.l{animation:a .5s ease both}@keyframes a{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}.k{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="800" height="300" rx="12" fill="#161b22"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<g class="l" style="animation-delay:0.0s"><text class="c" x="28" y="68">$ whoami</text></g>
+<g class="l" style="animation-delay:0.7s"><text class="t" x="28" y="102">André Luiz</text></g>
+<g class="l" style="animation-delay:1.4s"><text class="c" x="28" y="136">$ cat cargo.txt</text></g>
+<g class="l" style="animation-delay:2.1s"><text class="t" x="28" y="170">Analista de Operações @ Cogna</text></g>
+<g class="l" style="animation-delay:2.8s"><text class="c" x="28" y="204">$ ls interesses/</text></g>
+<g class="l" style="animation-delay:3.5s"><text class="t" x="28" y="238">python/   pln/   inovacao/</text></g>
+<text class="c" x="28" y="272">$</text><rect class="k" x="48" y="256" width="10" height="20" fill="#e6edf3"/></svg>

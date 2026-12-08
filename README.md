@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./terminal.svg" width="100%" alt="André Luiz, Analista de Operações na Cogna. Interesses: Python, PLN e inovação."/>
+  <img src="./terminal.svg" width="100%" alt="André Luiz, Analista de Operações, Inovação OPM, na Cogna. Interesses: Python, PLN e inovação."/>
 </div>
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-luiz-araujo-carvalho-33813b213/)
